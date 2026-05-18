@@ -2,6 +2,10 @@
 
 AgroSense is an AI powered smart farming MVP with crop recommendation, plant disease detection, fertilizer prediction, and an AI farming advisory assistant.
 
+## About the Project & Developer
+AgroSense was developed to bridge the gap between traditional agricultural knowledge and cutting-edge machine learning. By utilizing tools like Vision Transformers and Google Gemini, it empowers farmers to make quick and precise decisions regarding crop choice, disease treatment, and fertilizer usage. 
+
+Developed and maintained by **Sumit Ratna** (https://github.com/Sumit-Ratna).
 ## Structure
 
 ```text

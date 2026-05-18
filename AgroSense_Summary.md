@@ -4,6 +4,8 @@
 
 Importantly, this is an MVP that explicitly **excludes IoT and sensor integrations** to maintain simplicity and focus purely on AI model inference and advisory.
 
+## 👨‍💻 About the Developer
+Developed and maintained by **Sumit Ratna**. You can view the repository and other projects on GitHub: [Sumit-Ratna](https://github.com/Sumit-Ratna).
 ## 🏗 System Architecture & Tech Stack
 
 The project follows a decoupled client-server architecture:
